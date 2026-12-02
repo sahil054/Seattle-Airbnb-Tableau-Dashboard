@@ -2,6 +2,10 @@
 
 An interactive Tableau dashboard analyzing 2016 Seattle Airbnb data to show what drives nightly pricing and where hosts earn the most.
 
+https://public.tableau.com/app/profile/sahil.joshi8537/viz/Seattle_Airbnb_Project_17962505700200/Dashboard1
+
+`dashboard.png`: <img width="1512" height="807" alt="image" src="https://github.com/user-attachments/assets/a2eedf14-0ff8-48f5-bf2a-dd715e87da1e" />
+
 ## Business Question
 A prospective host wants to list a property on Airbnb. Which location, bedroom count, and time of year give the best chance of success?
 
@@ -25,6 +29,4 @@ Airbnb Listings 2016 (Seattle), sourced from Kaggle. The dataset and project wal
 Tableau Desktop (Public Edition), Mapbox, Excel/CSV source data
 
 ## Files
-- `Seattle_Airbnb_Project.twbx`: Tableau workbook
-- `dashboard.png`: <img width="1512" height="807" alt="image" src="https://github.com/user-attachments/assets/a2eedf14-0ff8-48f5-bf2a-dd715e87da1e" />
-
+- `Seattle_Airbnb_Project.twb`: Tableau workbook
