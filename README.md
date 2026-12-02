@@ -26,4 +26,5 @@ Tableau Desktop (Public Edition), Mapbox, Excel/CSV source data
 
 ## Files
 - `Seattle_Airbnb_Project.twbx`: Tableau workbook
-- `dashboard.png`: dashboard screenshot
+- `dashboard.png`: <img width="1512" height="807" alt="image" src="https://github.com/user-attachments/assets/a2eedf14-0ff8-48f5-bf2a-dd715e87da1e" />
+
